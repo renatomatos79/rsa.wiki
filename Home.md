@@ -14,6 +14,23 @@ Neste modelo temos uma_ Master Key_ responsável pela geração simultâneas das
 **Ponto fraco**: Este modelo é bem mais lento que o modelo simétrico
 
 ## Gerando o par de chaves:
+### Tamanho
+Precisamos definir o tamanho: 512, 1024, 2048, 4096, etc.
+Quanto maior o tamanho da chave mais lento será o processo associado a criptografia mas por um lado você poderá encripar um maior volume de dados.
+
+`var rsa = new RSAHelper(512);`
+
+### Gerando o par de chaves
+`var publicKey = rsa.PublicKey();` <br/>
+`var privateKey = rsa.PrivateKey();`
+
+### Criptografando a mensagem
+var encript = _rsa.EncryptString("Renato Matos", publicKey);
+
+### Desencriptando a mensagem
+var decript = _rsa.DecryptString(encript, privateKey);
+
+
 
 
 
