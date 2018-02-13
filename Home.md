@@ -16,7 +16,7 @@ Neste modelo temos uma_ Master Key_ responsável pela geração simultâneas das
 ## Gerando o par de chaves:
 ### Tamanho
 Precisamos definir o tamanho: 512, 1024, 2048, 4096, etc.
-Quanto maior o tamanho da chave mais lento será o processo associado a criptografia mas por um lado você poderá encripar um maior volume de dados.
+Quanto maior o tamanho da chave mais lento será o processo associado a criptografia mas por um lado você poderá encriptar um maior volume de dados.
 
 `var rsa = new RSAHelper(512);`
 
@@ -25,10 +25,13 @@ Quanto maior o tamanho da chave mais lento será o processo associado a criptogr
 `var privateKey = rsa.PrivateKey();`
 
 ### Criptografando a mensagem
-var encript = _rsa.EncryptString("Renato Matos", publicKey);
+var encript = rsa.EncryptString("Renato Matos", publicKey);
 
 ### Desencriptando a mensagem
-var decript = _rsa.DecryptString(encript, privateKey);
+var decript = rsa.DecryptString(encript, privateKey);
+
+### Vídeo mostrando a aplicação em execução
+[Video apresentando o projeto](https://www.youtube.com/watch?v=b9Gb9v675YI&list=PL4G9uRWxf6dYhXMZ2lo5KFJMw1VDe_gFY)
 
 
 
